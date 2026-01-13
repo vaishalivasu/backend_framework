@@ -26,7 +26,7 @@ public class BaseApiClass {
 		RequestSpecBuilder builder = new RequestSpecBuilder();
 		builder.setBaseUri(fLib.getDataFromPropertyFile("BASEUri"));
 		builder.setContentType(ContentType.JSON);
-		builder.setAuth(basic("username", "password"));
+		//builder.setAuth(basic("username", "password"));
 		//builder.addHeader("", "");
 		specReqObj = builder.build();
 

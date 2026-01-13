@@ -19,6 +19,11 @@ public class JsonUtils {
 	
 	FileUtility fLib = new FileUtility();
 	
+//	public Object getDataFromJsonPath(Response res, String jsonpath) {
+//		Object js = res.jsonPath().get(jsonpath);
+//		return js;
+//	}
+	
 	public String getDataOnJsonPath(Response res, String jsonXpath) {
 		List<Object> list = JsonPath.read(res.asString(), jsonXpath);
 		return list.get(0).toString();
